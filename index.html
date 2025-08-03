@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Container limits width & centers content */
+    .container {
+      max-width: 700px;  /* limits width */
+      margin: 40px auto; /* center horizontally and add top/bottom margin */
+      padding: 20px;
+      background-color: #fff;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(75, 123, 236, 0.3);
+      font-family: Arial, sans-serif;
+    }
+
+    /* Heading style */
+    h2 {
+      color: #d8509b;
+      border-bottom: 3px solid #4b7bec;
+      padding-bottom: 5px;
+      margin-bottom: 15px;
+      font-weight: 700;
+    }
+
+    /* Paragraph & list styling */
+    p, li {
+      font-size: 16px;
+      color: #333;
+      margin-bottom: 12px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+    </style>
+</head>
+<body>
+  <header>
+    <h1>Hi, I'm <span style="color: #74c69d; font-weight: bold;">Jane Maina</span> 👋</h1>
+    <p>An aspiring full-stack developer with a scientific edge and a love for learning.</p>
+    <p>I don’t just code — I create, I learn, I grow. Welcome to my portfolio!</p>  
+</header>
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm a passionate and ambitious beginner in software engineering, currently exploring the exciting world of technology.</p>
+    <p>I am passionate about building tech solutions that create impact. I enjoy learning new technologies and turning ideas into reality through code.</p>
+    <p>Though my academic background is rooted in health sciences, my curiosity and love for innovation have led me to pursue a new path in <strong>tech</strong>. I’m especially drawn to <strong>full-stack web development</strong>, <strong>artificial intelligence (AI)</strong>, and <strong>machine learning</strong>.</p>
+    <p>I believe that with dedication and continuous learning, I can build impactful solutions that bridge technology and real-world challenges.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Programming Languages</h2>
+    <ul>
+      <li>Basic Python</li>
+      <li>Visual Studio Code (VS Code)</li>
+      <li>HTML5 & CSS3</li>
+      <li>SQL (beginner level)</li>
+      <li>Command Line (Terminal/Git Bash basics)</li>
+    </ul>
+  </section>
+
+  <section id="education">
+    <h2>Educational Background</h2>
+    <div class= "education-item">
+    <h3>University of Nairobi</h3>
+    <p><strong>Bachelor of Science in Medical Laboratory Science and Technology</strong></p>
+    <p>Graduated: 2025</p>
+    </div>
+    <div class="education-item">
+    <h3>Kenya Certificate of Secondary Education (KCSE)</h3>
+    <p><strong>A- (79 points)</strong></p>
+    </div>
+    <a href="assets/MyCV.pdf" target="_blank" download class="cv-button">
+  Download My CV
+</a>
+
+  </section>
+
+  <section id="interests">
+    <h2>Interests</h2>
+    <p>I’m deeply fascinated by the power of <strong>technology to solve real-world problems</strong>. 
+    Coming from a scientific background, I’ve developed a passion for building smart, efficient systems 
+    that impact lives — whether in health, business, or education.</p>
+    <ul>
+        <li>Solving problems with <strong>data, logic, and creativity</strong></li>
+        <li>Building a solid foundation in <strong>full-stack development</strong></li>
+        <li>Exploring how <strong>AI & Machine Learning</strong> can transform industries</li>
+        <li>Creating <strong>web applications</strong> that are fast, accessible, and user-friendly</li>
+        <li>Lifelong learning through hands-on projects and online communities</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <ul>
+      <li>
+        <strong>Portfolio Website</strong> – A personal website showcasing my journey. <a href="#">View</a>
+      </li>
+      <li>
+        <strong>Python calculator</strong> – A command-line calculator that performs basic operations like addition, subtraction, multiplication, and division. <a href="https://github.com/JawamaKE/python-week1.git">View</a>
+      </li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form action="https://formspree.io/f/mjkoeray" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required><br>
+      <input type="email" name="email" placeholder="Your Email" required><br>
+      <textarea name="message" placeholder="Your Message" rows="5" required></textarea><br>
+      <button type="submit">Send Message</button>
+    </form>
+    <div class="contact-direct">
+    <p>📧 <strong>Email:</strong> <a href="mailto:janewangu44@gmail.com">janewangu44@gmail.com</a></p>
+    <p>📞 <strong>Phone:</strong> <a href="tel:+254722902179">+254 722 902179</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 [Jane Maina]. All rights reserved.</p>
+  </footer>
+</body>
+</html>
